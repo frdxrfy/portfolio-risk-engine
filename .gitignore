@@ -1,0 +1,11 @@
+# Keep raw data out of git, but track the one small sample so the example runs.
+data/*
+!data/sample.csv
+
+# Local virtual environment
+finenv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
